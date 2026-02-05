@@ -22,7 +22,9 @@ Because this is a prototype, the audio files are not included in the repository.
 1.  Go to the `public/audio` directory.
 2.  Add your main audio files here (e.g., `explore1.mp3`).
 
-> **Tip:** You can verify exactly which filenames the code is looking for by checking the top of [public/js/main.js](public/js/main.js).
+The project currently expects:  
+`track1.mp3` - `track6.mp3`  
+`explore1.mp3` - `explore7.mp3`  
 
 ## Running the Application
 

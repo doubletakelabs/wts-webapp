@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="/js/fitty.min.js"></script>
+    <script src="/js/socket.io.js"></script>
+    <title>Where There's Smoke</title>
+  </head>
+  <body>
+    <div id="loading"></div>
+    <div class="page hidden" id="select_page">
+      <h2 class="grid-text" id="main_text">EXPLORE</h2>
+      <button class="continue_btn display_none" id="continue_end">
+        CONTINUE
+      </button>
+      <button class="continue_btn display_none" id="agency">PLAY STORY</button>
+    </div>
+    <div class="page hidden" id="audio_page">
+      <div class="playing-container">
+        <button class="pause_btn" id="pause">
+          <img src="img/pause.svg" />
+        </button>
+        <div class="play-text" id="play-text">PLAYING</div>
+      </div>
+    </div>
+    <div class="page" id="text_page">
+      <div class="evoke">
+        <div class="start-text" id="start_text1">
+          <p class="fit">WHERE</p>
+          <p class="fit">THERE&rsquo;S</p>
+          <p class="fit">SMOKE</p>
+          <br /><br />
+        </div>
+        <div class="start-text hidden" id="start_text2">
+          <p class="fit">YOU&rsquo;LL HAVE 30 MINUTES TO</p>
+          <p class="fit">TRAVERSE A LANDSCAPE OF</p>
+          <p class="fit">LIFE, LOSS AND MEMORY.</p>
+          <br /><br />
+        </div>
+        <div class="start-text hidden" id="start_text3">
+          <p class="fit">THERE IS NO ONE OR</p>
+          <p class="fit">RIGHT WAY TO NAVIGATE</p>
+          <p class="fit">THE FOLLOWING EXPERIENCE.</p>
+          <br /><br />
+        </div>
+        <div class="start-text hidden" id="start_text4">
+          <p class="fit">AS YOU EXPLORE, FEEL FREE</p>
+          <p class="fit">TO TOUCH AND MOVE THINGS.</p>
+          <p class="spacer"></p>
+          <p class="fit">THERE WILL ALSO BE MOMENTS</p>
+          <p class="fit">WHERE YOU ARE ASKED TO SHARE.</p>
+          <p class="spacer"></p>
+          <p class="fit">USE YOUR PHONE&rsquo;S FLASHLIGHT</p>
+          <p class="fit">TO LIGHT THE WAY.</p>
+          <br /><br />
+        </div>
+        <div class="start-text hidden" id="start_text5">
+          <p class="fit">ALL FAMILIES HAVE SECRETS, SKELETONS</p>
+          <p class="fit">HIDDEN IN CLOSETS, THINGS LEFT</p>
+          <p class="fit">UNSAID</p>
+          <br /><br />
+        </div>
+        <div class="end-text hidden" id="ending_text1">
+          <div class="fit">&ldquo;GRIEF IS NOT LINEAR.</div>
+          <div class="fit">PEOPLE KEPT TELLING ME THAT</div>
+          <div class="fit">ONCE THIS HAPPENED OR THAT</div>
+          <div class="fit">PASSED, EVERYTHING WOULD</div>
+          <div class="fit">BE BETTER. SOME PEOPLE</div>
+          <div class="fit">GAVE ME ONE YEAR TO GRIEVE.</div>
+          <div class="fit">THEY SAW GRIEF AS A</div>
+          <div class="fit">STRAIGHT LINE WITH A</div>
+          <div class="fit">BEGINNING, MIDDLE AND END.</div>
+          <div class="fit">BUT IT IS NOT LINEAR.</div>
+          <div class="fit">IT IS DISJOINTED.&rdquo;</div>
+          <div class="fit">- ANN HOOD</div>
+        </div>
+        <div class="end-text hidden" id="ending_text2">
+          <div class="fit">YOU HAVE RUN OUT OF TIME.</div>
+          <div class="fit">THIS PART OF THE EXPERIENCE</div>
+          <div class="fit">HAS ENDED.</div>
+          <p class="spacer"></p>
+          <div class="fit">PLEASE RETURN TO YOUR SEAT.</div>
+          <div class="fit">THERE IS ONE LAST THING TO DO.</div>
+        </div>
+        <div class="end-text hidden" id="ending_text3">
+          <div class="fit">IT IS TIME TO LET GO</div>
+          <div class="fit">OF THE OBJECT YOU</div>
+          <div class="fit">CHOSE AT THE START</div>
+          <div class="fit">OF THIS EXPERIENCE.</div>
+          <p class="spacer"></p>
+          <div class="fit">NEXT TO THE OBJECT</div>
+          <div class="fit">YOU DREW, PLEASE WRITE</div>
+          <div class="fit">WHO YOU WOULD GIVE</div>
+          <div class="fit">IT TO AFTER YOU&rsquo;VE</div>
+          <div class="fit">PASSED AWAY AND WHY?</div>
+        </div>
+      </div>
+      <button class="continue_btn" id="continue">CONTINUE</button>
+    </div>
+    <script type="text/javascript" src="js/main.js"></script>
+  </body>
+</html>
